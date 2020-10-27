@@ -17,7 +17,8 @@ The goal of the project is to provide easy and convenient way to track time spen
 ## System Sequence Diagrams
 ![Sequence](https://user-images.githubusercontent.com/22458147/97345705-12d2dc00-1893-11eb-9f8f-f0219bc0ae16.png)
 ## Database Diagrams
-<img width="533" alt="db" src="https://user-images.githubusercontent.com/22458147/97345863-4d3c7900-1893-11eb-9777-91c8510f1ed9.png">
+<img width="1000" alt="db" src="https://user-images.githubusercontent.com/22458147/97345863-4d3c7900-1893-11eb-9777-91c8510f1ed9.png">
+
 ***
 
 ## Non functional requirements
