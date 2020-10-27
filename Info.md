@@ -8,14 +8,23 @@ The goal of the project is to provide easy and convenient way to track time spen
 * User
 * Guest
 ## Use Case Diagrams
-![GuestUseCase](https://user-images.githubusercontent.com/22458147/97345600-eae37880-1892-11eb-9589-669fbbffa914.png)
+<img width="500" alt="db" src="https://user-images.githubusercontent.com/22458147/97345600-eae37880-1892-11eb-9589-669fbbffa914.png">
+
 ***
-![UserUseCase](https://user-images.githubusercontent.com/22458147/97345695-0e0e2800-1893-11eb-9cdd-dc6aa9cfdd18.png)
+
+<img width="1600" heigth="2000" alt="db" src="https://user-images.githubusercontent.com/22458147/97345695-0e0e2800-1893-11eb-9cdd-dc6aa9cfdd18.png">
+
 ***
-![AdminUseCase](https://user-images.githubusercontent.com/22458147/97345701-10708200-1893-11eb-8ad9-c8f8323a11e1.png)
+
+<img width="1000" heigth="2000" alt="db" src="https://user-images.githubusercontent.com/22458147/97345701-10708200-1893-11eb-8ad9-c8f8323a11e1.png">
+
 ***
+
 ## System Sequence Diagrams
-![Sequence](https://user-images.githubusercontent.com/22458147/97345705-12d2dc00-1893-11eb-9f8f-f0219bc0ae16.png)
+<img width="1000" heigth="2000" alt="db" src="https://user-images.githubusercontent.com/22458147/97345705-12d2dc00-1893-11eb-9f8f-f0219bc0ae16.png">
+
+***
+
 ## Database Diagrams
 <img width="1000" alt="db" src="https://user-images.githubusercontent.com/22458147/97345863-4d3c7900-1893-11eb-9777-91c8510f1ed9.png">
 
