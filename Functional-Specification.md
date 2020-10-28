@@ -60,7 +60,7 @@ The goal of the project is to provide easy and convenient way to track time spen
 ***
 
 ## Architecture Overview
-Mainly project architecture is based on monolith strcture. We use 3 tier architecture approach along with MVC and Repository design patterns. Also one module of the whole system is implemented as a standalone gRPC service.
+Mainly project architecture is based on monolith strcture. We use 3 tier architecture approach along with MVC and Repository design patterns. Also one module (email notification) is implemented as a standalone gRPC service.
 
 The base of the whole system is a Model-View-Controller (MVC) architectural pattern, which separates an application into three main groups of components: Models, Views, and Controllers. It helps to achieve separation of concerns.
 
