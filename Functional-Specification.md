@@ -1,10 +1,15 @@
 # Introduction
 The purpose of this document is to define the characteristics of the new modern time tracking system.
+
+***
+
 # Audience
 This document targets the following audience:
 * Architecture for consistency checks of the implementation concept;
 * Individuals responsible for the product/systems;
 * QA;
+
+***
 
 ## Project Overview
 The goal of the project is to provide easy and convenient way to track time spending. System allows to create tasks, set priorities, separate tasks by categories and see how much time was spent on different activities. Also it provides some notification facilities to keep user in the loop of planned activities.
