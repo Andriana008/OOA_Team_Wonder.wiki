@@ -27,6 +27,8 @@ The goal of the project is to provide easy and convenient way to track time spen
 9| Delete task
 10| View account statistic about completed/active tasks
 11| View archived tasks
+12| Subscribe on email notifications about system events (task activity based)
+13| Unsubscribe from email notifications about system events (task activity based)
 
 ### Admin Functional requirements
 № | Description
