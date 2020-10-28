@@ -60,8 +60,11 @@ The goal of the project is to provide easy and convenient way to track time spen
 ***
 
 ## Architecture Overview
-+
+Mainly project architecture is based on monolith strcture. We use 3 tier architecture approach along with MVC and Repository design patterns. Also one module of the whole system is implemented as a standalone gRPC service.
 
+The base of the whole system is a Model-View-Controller (MVC) architectural pattern, which separates an application into three main groups of components: Models, Views, and Controllers. It helps to achieve separation of concerns.
+
+Email notification module is implemented as separate gRPC service. It help us to focuse on high performance as it uses the HTTP/2 protocol to transport binary messages and relies on the Protocol Buffers language to define service contracts.
 
 ***
 
