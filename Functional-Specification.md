@@ -59,6 +59,12 @@ The goal of the project is to provide easy and convenient way to track time spen
 
 ***
 
+## Architecture Overview
++
+
+
+***
+
 ## Use Case Model
 ### List of actors
 * Admin
