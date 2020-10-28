@@ -70,6 +70,9 @@ As a database we use MSSQL. For managing and creating db models we relies on ent
 
 Our application will be hosted on Kestrel servers (gRPC email service will be hosted as a separate application).
 
+
+<img width="1600" alt="db" src="https://user-images.githubusercontent.com/24880621/97484944-17b29100-1962-11eb-8136-02e4cd628e9c.png">
+
 ***
 
 ## Use Case Model
