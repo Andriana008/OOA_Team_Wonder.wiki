@@ -66,6 +66,10 @@ The base of the whole system is a Model-View-Controller (MVC) architectural patt
 
 Email notification module is implemented as separate gRPC service. It help us to focuse on high performance as it uses the HTTP/2 protocol to transport binary messages and relies on the Protocol Buffers language to define service contracts.
 
+As a database we use MSSQL. For managing and creating db models we relies on entity framework and Code First approach.
+
+Our application will be hosted on Kestrel servers (gRPC email service will be hosted as a separate application).
+
 ***
 
 ## Use Case Model
