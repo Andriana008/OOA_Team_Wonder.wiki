@@ -31,6 +31,13 @@ Also communication between main component and gRPC email service is also done in
 * Application of rate limits: Rate limit a malicious client
 * Authentication: Enforce authentication and authorization prior to granting access to data
 
+## Interaction with a client
+
+App Service is secured with HTTPS, so that client browsers can make secured HTTPS connections to our domain. It is possible to enforce HTTPS for out service - unsecured requests will be turned away before they even reach your application code.
+
+Also there are a lot of other security configurations which could be applied (authenticate through Azure Active Directory (AD)
+, restrict incoming source IP addresses, etc...). 
+
 ***
 
 
@@ -46,7 +53,7 @@ Here is a link for visiting our site: [TaskManager](https://ooa-mvc.azurewebsite
 ***
 
 
-# Monitoring
+# Monitoring and Telemetry
 Using tools provided by Azure Cloud, we collect a different kind of information about our product.
 
 The image below shows general information about failed requests, server response time, and server requests.
@@ -77,8 +84,4 @@ The image below shows live metrics collecting during using the system.
 
 ***
 
-
-# Telemetry
-
-***
 
