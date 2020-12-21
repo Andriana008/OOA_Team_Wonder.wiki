@@ -20,6 +20,17 @@ Also we use Circuit Breaker pattern in login procedure - user account will be bl
 
 # Security Model
 
+Application security is base on ASP.NET Core Identity:
+* Is an API that supports user interface (UI) login functionality;
+* Manages users, roles, passwords, profile data, roles, claims, tokens, email confirmation;
+
+![secuiry](https://user-images.githubusercontent.com/24880621/102823160-08d8df80-43e3-11eb-8ef9-61dec636a9af.png)
+
+Also communication between main component and gRPC email service is also done in a secure way as gRPC-based APIs need to defense against vulnerabilities, so the next security checks are handled:
+* Content validation: Weed out malicious payload within the binary messages
+* Application of rate limits: Rate limit a malicious client
+* Authentication: Enforce authentication and authorization prior to granting access to data
+
 ***
 
 
