@@ -6,10 +6,14 @@ Azure SQL Database. Database models are created using Code First approach.
 ***
 
 # Resiliency Model
-In our application resiliency patterns are mainly used when we handle interaction between main app component (MVC application with database and all internal logic) and gRPC email service (service which sends emails when it receives request google protobuf request via HTTP/2 protocol)
+In our application resiliency patterns are mainly used when we handle interaction between main app component (MVC application with database and all internal logic) and gRPC email service (service which sends emails when it receives request google protobuf request via HTTP/2 protocol):
 
-Also we use Circuit Breaker pattern in logic procedure - user account will be blocked if authentication failure counter exceeds some predefined value.
+* Retry - if email service didn't send any response, we going to send gRPC request one more time;
+* Timeout - retry mechanism will be invoked after some predefined timeout;
 
+Also we use Circuit Breaker pattern in login procedure - user account will be blocked if authentication failure counter exceeds some predefined value.
+
+![state](https://user-images.githubusercontent.com/24880621/102819580-5dc52780-43dc-11eb-94e4-bcd47e09bfdd.png)
 
 ***
 
