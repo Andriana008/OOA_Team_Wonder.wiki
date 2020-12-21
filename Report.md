@@ -32,28 +32,29 @@ Using tools provided by Azure Cloud, we collect a different kind of information 
 
 The image below shows general information about failed requests, server response time, and server requests.
 
-![5](https://user-images.githubusercontent.com/22458147/102779886-a90c1580-439d-11eb-9d01-90d1dae37e59.jpg)
+![image](https://user-images.githubusercontent.com/22458147/102781118-c9d56a80-439f-11eb-9f8b-55630416ba06.png)
 
 The image below shows detailed information about requests.
 
-![1](https://user-images.githubusercontent.com/22458147/102779894-aad5d900-439d-11eb-8317-6f7aa7961fee.jpg)
+![image](https://user-images.githubusercontent.com/22458147/102781176-deb1fe00-439f-11eb-93e3-14f64b6a3b57.png)
 
 The image below shows detailed information about exceptions.
 
-![2](https://user-images.githubusercontent.com/22458147/102779896-ab6e6f80-439d-11eb-9b9b-54bec6d806c7.jpg)
+![image](https://user-images.githubusercontent.com/22458147/102781216-f4bfbe80-439f-11eb-9cfc-7a678013363b.png)
 
 The image below shows detailed information about failures.
 
-![3](https://user-images.githubusercontent.com/22458147/102779899-ab6e6f80-439d-11eb-92b7-048f45293615.jpg)
+![image](https://user-images.githubusercontent.com/22458147/102781274-16b94100-43a0-11eb-9b95-cb39af6b31ac.png)
 
 The image below shows detailed information about performance.
 
-![4](https://user-images.githubusercontent.com/22458147/102779902-ac070600-439d-11eb-8d88-7177dccabe65.jpg)
+![image](https://user-images.githubusercontent.com/22458147/102781323-2afd3e00-43a0-11eb-8853-e4d4579e0735.png)
 
 The image below shows live metrics collecting during using the system.
 
 ![6](https://user-images.githubusercontent.com/22458147/102779892-aad5d900-439d-11eb-803f-2b393a25df49.jpg)
 
+![image](https://user-images.githubusercontent.com/22458147/102781512-76afe780-43a0-11eb-88b3-86c8ce72f972.png)
 
 ***
 
