@@ -9,6 +9,22 @@ CI/CD is configured for next resources (main MVC part, gRPC email service, SQL s
 
 ![image](https://user-images.githubusercontent.com/24880621/102889322-20f04380-4463-11eb-9919-90ec081409cd.png)
 
+After new commit is pushed to feature-deploy branch next actions will be triggered:
+* Continuous integration triggers application build and unit tests;
+* Continuous deployment trigger deployment of application artifacts with environment-specific parameters;
+* Deployment to Web Apps;
+* Azure Application Insights collects and analyzes health, performance, and data usage;
+
+After that we are able to view all statistics from our deployed components.
+
+OOA-MVC CI/CD logs:
+
+![ooa-mvc-cicd](https://user-images.githubusercontent.com/24880621/102888878-4cbef980-4462-11eb-89ac-e23b22626369.png)
+
+OOA-EmailService CI/CD logs:
+
+![ooa-emailservice-cicd](https://user-images.githubusercontent.com/24880621/102888986-76782080-4462-11eb-8fab-bbb2f5ee995a.png)
+
 
 ***
 
