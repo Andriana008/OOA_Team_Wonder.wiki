@@ -1,5 +1,8 @@
 # CI/CD pipelines
 
+![cicd](https://user-images.githubusercontent.com/24880621/102888363-47ad7a80-4461-11eb-80fd-77b5f5f5ad55.png)
+
+
 ***
 
 # Storage
