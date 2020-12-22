@@ -1,6 +1,13 @@
 # CI/CD pipelines
 
+We have separate branch where azure CI/CD is configured - [feature-deploy](https://github.com/Andriana008/OOA_Team_Wonder/tree/feature-deploy)
+
 ![cicd](https://user-images.githubusercontent.com/24880621/102888363-47ad7a80-4461-11eb-80fd-77b5f5f5ad55.png)
+
+
+CI/CD is configured for next resources (main MVC part, gRPC email service, SQL server):
+
+![image](https://user-images.githubusercontent.com/24880621/102889322-20f04380-4463-11eb-9919-90ec081409cd.png)
 
 
 ***
