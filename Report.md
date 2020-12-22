@@ -17,11 +17,11 @@ After new commit is pushed to feature-deploy branch next actions will be trigger
 
 After that we are able to view all statistics from our deployed components.
 
-OOA-MVC CI/CD logs:
+### OOA-MVC CI/CD logs:
 
 ![ooa-mvc-cicd](https://user-images.githubusercontent.com/24880621/102888878-4cbef980-4462-11eb-89ac-e23b22626369.png)
 
-OOA-EmailService CI/CD logs:
+### OOA-EmailService CI/CD logs:
 
 ![ooa-emailservice-cicd](https://user-images.githubusercontent.com/24880621/102888986-76782080-4462-11eb-8fab-bbb2f5ee995a.png)
 
