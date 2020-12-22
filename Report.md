@@ -1,3 +1,7 @@
+# CI/CD pipelines
+
+***
+
 # Storage
 Azure SQL Database. Database models are created using Code First approach.
 
